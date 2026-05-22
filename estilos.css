@@ -1,0 +1,83 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: #EBEDEC;
+}
+
+
+.flexbox{
+    display: flex;
+    justify-content: space-between;
+    background-color: #66FAB2;
+    padding: 15px;
+}
+
+.flexbox a{
+
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid div{
+
+    background-color: #FFFFFF;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.grid div img{
+
+    width: 100%;
+    border-radius: 20px;
+}
+
+.hamburguesa {
+
+    display: none;
+}
+/*=============================================================================================*/
+/*Aqui para la version escritorio oculto con display none el label y el input con #menu-toggle*/
+/*=============================================================================================*/
+#menu-toggle{
+    display: none;
+} 
+
+@media (max-width: 768px) {
+
+    .hamburguesa{
+
+        display: block;
+        padding: 20px;
+    }
+
+    .flexbox{
+       display: none;
+       flex-direction: column;
+
+    }
+/*=============================================================================================*/
+     #menu-toggle:checked ~ .flexbox{  /*Aqui para la version mobile muestro con display flex  el label #menu-toggle*/
+        display: flex;
+    }
+/*=============================================================================================*/
+    .grid{
+     grid-template-columns: 1fr;
+
+    }
+
+
+
+
+    
+}
